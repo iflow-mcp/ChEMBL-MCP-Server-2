@@ -1,5 +1,5 @@
 {
-  "name": "chembl-server",
+  "name": "@iflow-mcp/chembl-server",
   "version": "1.0.0",
   "description": "A comprehensive Model Context Protocol server for accessing ChEMBL chemical database with 27 specialized tools for drug discovery, chemical informatics, and bioactivity analysis",
   "main": "build/index.js",
